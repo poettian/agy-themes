@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="sealBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b83832"/>
+      <stop offset="100%" stop-color="#8c2320"/>
+    </linearGradient>
+    <linearGradient id="goldTrim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2cf7e"/>
+      <stop offset="100%" stop-color="#c9933c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 约 10% 留白的朱红宫印圆章，在深浅色界面下均清晰醒目 -->
+  <circle cx="128" cy="128" r="102" fill="url(#sealBg)"/>
+  <circle cx="128" cy="128" r="95" fill="none" stroke="url(#goldTrim)" stroke-width="3.5" opacity="0.88"/>
+
+  <!-- 覆雪故宫飞檐剪影 -->
+  <path d="M 52 146 Q 92 136 128 96 Q 164 136 204 146 Q 164 152 128 150 Q 92 152 52 146 Z" fill="url(#goldTrim)"/>
+  <path d="M 58 143 Q 94 132 128 95 Q 162 132 198 143 Q 162 138 128 106 Q 94 138 58 143 Z" fill="#ffffff"/>
+
+  <!-- 宫殿屋身简笔 -->
+  <rect x="86" y="150" width="84" height="32" rx="3" fill="#fdfbf7" opacity="0.92"/>
+  <rect x="114" y="160" width="28" height="22" rx="2" fill="#9e2a25"/>
+  <line x1="76" y1="184" x2="180" y2="184" stroke="url(#goldTrim)" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- 飘雪点缀 -->
+  <g fill="#ffffff">
+    <circle cx="84" cy="84" r="4.5" opacity="0.95"/>
+    <circle cx="168" cy="78" r="3.8" opacity="0.9"/>
+    <circle cx="182" cy="108" r="3" opacity="0.82"/>
+    <circle cx="72" cy="112" r="2.8" opacity="0.8"/>
+    <circle cx="128" cy="64" r="3.4" opacity="0.92"/>
+  </g>
+</svg>

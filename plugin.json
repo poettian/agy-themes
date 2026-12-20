@@ -1,0 +1,12 @@
+{
+  "name": "agy-themes",
+  "displayName": "AGY Themes",
+  "description": "精选 Antigravity UI 主题合集（持续更新），包含配色方案、语法高亮与动态壁纸。当前收录：故宫初雪（浅色写实雪景主题）。",
+  "version": "1.0.0",
+  "author": {
+    "name": "poettian",
+    "url": "https://github.com/poettian"
+  },
+  "repository": "https://github.com/poettian/agy-themes",
+  "logo": "assets/logo.svg"
+}

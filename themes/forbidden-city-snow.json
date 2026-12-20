@@ -1,0 +1,68 @@
+{
+  // 故宫初雪 · Forbidden City First Snow (Light Theme)
+  "id": "forbidden-city-snow",
+  "label": "故宫初雪",
+  "mode": "light",
+  "seeds": {
+    // 核心配色：宣纸雪白底、墨黛深灰文字、故宫朱红主色
+    "background": "#f8f5ef",
+    "foreground": "#2a2c34",
+    "primary": "#a8322d",
+    "primaryForeground": "#fdfbf7",
+    "codeForeground": "#8c302b",
+
+    // 界面层级与状态色
+    "sidebar": "#f1ece3",
+    "card": "#fdfbf7",
+    "homeGlow": "#d4a85328",
+    "border": "#9a8a762e",
+    "cardBorder": "#9a8a763d",
+    "link": "#9e3528",
+    "success": "#35684a",
+    "warning": "#946414",
+    "error": "#b52b30",
+
+    // 高对比度模式增强
+    "sidebarStrong": "#eae3d7",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#7f6e595c",
+    "cardBorderStrong": "#7f6e596e"
+  },
+  "syntax": {
+    "comment": "#706e68",
+    "punctuation": "#63615c",
+    "property": "#345b7a",
+    "deleted": "#b52b30",
+    "inserted": "#2f6644",
+    "tag": "#a8322d",
+    "constant": "#8c3b54",
+    "number": "#9c4728",
+    "string": "#35684a",
+    "attrName": "#8c5d12",
+    "builtin": "#345b7a",
+    "operator": "#7a533b",
+    "variable": "#2a2c34",
+    "attrValue": "#35684a",
+    "keyword": "#a8322d",
+    "function": "#8c5d12",
+    "className": "#7a4918",
+    "regex": "#7a4466"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/forbidden-city-snow/home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/forbidden-city-snow/chat.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    },
+    "chatColumn": {
+      "src": "assets/forbidden-city-snow/chat-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

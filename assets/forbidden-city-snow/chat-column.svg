@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <defs>
+    <!-- 柔边宣纸阅读区衬底：保留四角写实景致，同时确保中央正文与代码清晰易读 -->
+    <linearGradient id="readingVeil" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f8f5ef" stop-opacity="0"/>
+      <stop offset="10%" stop-color="#f8f5ef" stop-opacity="0.58"/>
+      <stop offset="50%" stop-color="#f8f5ef" stop-opacity="0.68"/>
+      <stop offset="90%" stop-color="#f8f5ef" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#f8f5ef" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="1000" fill="url(#readingVeil)"/>
+</svg>
