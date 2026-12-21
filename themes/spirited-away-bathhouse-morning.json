@@ -1,0 +1,68 @@
+{
+  // 千与千寻 · 油屋晨光 (Spirited Away: Bathhouse Morning Light Theme)
+  "id": "spirited-away-bathhouse-morning",
+  "label": "千与千寻 · 油屋晨光",
+  "mode": "light",
+  "seeds": {
+    // 核心配色：晨光象牙白底、温润炭墨灰正文、油屋朱红主强调色
+    "background": "#faf6ee",
+    "foreground": "#2c2724",
+    "primary": "#b3392e",
+    "primaryForeground": "#fdfbf7",
+    "codeForeground": "#8c3b2f",
+
+    // 界面层级与状态色
+    "sidebar": "#f3ece0",
+    "card": "#fdfaf4",
+    "homeGlow": "#e4b4642e",
+    "border": "#947f682e",
+    "cardBorder": "#947f683d",
+    "link": "#9e3c2c",
+    "success": "#346b48",
+    "warning": "#966212",
+    "error": "#b52d32",
+
+    // 高对比度模式增强
+    "sidebarStrong": "#ebe2d3",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#78634d5c",
+    "cardBorderStrong": "#78634d6e"
+  },
+  "syntax": {
+    "comment": "#6d655c",
+    "punctuation": "#615950",
+    "property": "#345e73",
+    "deleted": "#b52d32",
+    "inserted": "#2f6845",
+    "tag": "#b3392e",
+    "constant": "#8a3c52",
+    "number": "#9c4d24",
+    "string": "#346b48",
+    "attrName": "#8e5c12",
+    "builtin": "#345e73",
+    "operator": "#7a533b",
+    "variable": "#2c2724",
+    "attrValue": "#346b48",
+    "keyword": "#b3392e",
+    "function": "#8e5c12",
+    "className": "#7a4a18",
+    "regex": "#7a4464"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/spirited-away-bathhouse-morning/home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/spirited-away-bathhouse-morning/chat.svg",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chatColumn": {
+      "src": "assets/spirited-away-bathhouse-morning/chat-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

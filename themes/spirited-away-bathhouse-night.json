@@ -1,0 +1,68 @@
+{
+  // 千与千寻 · 油屋夜灯 (Spirited Away: Bathhouse Lantern Night Dark Theme)
+  "id": "spirited-away-bathhouse-night",
+  "label": "千与千寻 · 油屋夜灯",
+  "mode": "dark",
+  "seeds": {
+    // 核心配色：静谧暮蓝夜空底、暖灯宣纸白正文、油屋朱红主强调色
+    "background": "#171b27",
+    "foreground": "#efe8dc",
+    "primary": "#be4136",
+    "primaryForeground": "#fffaf4",
+    "codeForeground": "#f2be6b",
+
+    // 界面层级与状态色
+    "sidebar": "#12151f",
+    "card": "#1e2333",
+    "homeGlow": "#f2b3552b",
+    "border": "#d6b89226",
+    "cardBorder": "#d6b89236",
+    "link": "#f0b860",
+    "success": "#74c290",
+    "warning": "#f2b857",
+    "error": "#f06e66",
+
+    // 高对比度模式增强
+    "sidebarStrong": "#0d1018",
+    "cardStrong": "#242a3d",
+    "borderStrong": "#d6b89252",
+    "cardBorderStrong": "#d6b89266"
+  },
+  "syntax": {
+    "comment": "#8c97ad",
+    "punctuation": "#a7b0c2",
+    "property": "#86badc",
+    "deleted": "#f06e66",
+    "inserted": "#74c290",
+    "tag": "#f07a6e",
+    "constant": "#d4a4e3",
+    "number": "#f0a067",
+    "string": "#82c99a",
+    "attrName": "#f2c06b",
+    "builtin": "#86badc",
+    "operator": "#d6b892",
+    "variable": "#efe8dc",
+    "attrValue": "#82c99a",
+    "keyword": "#f07a6e",
+    "function": "#f2c06b",
+    "className": "#f2c97d",
+    "regex": "#d99cc0"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/spirited-away-bathhouse-night/home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/spirited-away-bathhouse-night/chat.svg",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chatColumn": {
+      "src": "assets/spirited-away-bathhouse-night/chat-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
